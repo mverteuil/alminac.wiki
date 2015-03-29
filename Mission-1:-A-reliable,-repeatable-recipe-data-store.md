@@ -86,3 +86,21 @@ Traceback (most recent call last):
     self.fp = open(file, modeDict[mode])
 IOError: [Errno 2] No such file or directory: 'temp/src/minecraft/minecraft_ff_in.jar'
 ```
+
+## 2015/03/29
+
+I've tracked down `1.8.json` and `1.8.jar` from a friend, and am attempting to decompile with these now. This is the version it is *designed* to work with, so I imagine this should work.
+
+### 1.8
+Wrong. Now investigating...
+```terminal
+== MCP 9.10 (data: 9.10, client: 1.8, server: 1.8) ==
+# found ff, ff patches, srgs, name csvs, doc csvs, param csvs, astyle, astyle config, scalac, rg, ss
+Looking in /Users/mverteuil/Library/Application Support/minecraft/versions for mc installs... OK
+Copying assets... OK
+Parsing JSON file... OK
+Looking for minecraft main jar... Not found
+Copying minecraft main jar... OK
+> Checking libraries...
+	Copying library trove4j... Error copying library net.sf.trove4j:trove4j:3.0.3
+```
