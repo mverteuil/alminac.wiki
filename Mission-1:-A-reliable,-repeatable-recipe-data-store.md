@@ -180,5 +180,40 @@ Aha! I looked into the minecraft client settings and realized that they aren't a
 
 Again, a promising amount of time has elapsed...
 
+Success!
 
+```terminal
+ ❯ ./decompile.sh                                                                                                                                                                          [8:30:36 pm]
+== MCP 9.10 (data: 9.10, client: 1.8, server: 1.8) ==
+# found ff, ff patches, srgs, name csvs, doc csvs, param csvs, astyle, astyle config, scalac, rg, ss
+== Decompiling client using fernflower ==
+> Creating SRGs
+> Applying SpecialSource
+> Applying MCInjector
+> Creating renamed srg
+> Filtering classes
+> Decompiling
+> Unpacking jar
+> Copying sources
+> Applying fernflower fixes
+> Applying patches
+> Cleaning comments
+- Done in 185.35 seconds
+== Reformating client ==
+> Cleaning sources
+> Replacing OpenGL constants
+> Reformating sources
+- Done in 11.19 seconds
+== Updating client ==
+> Adding javadoc
+> Renaming sources
+- Done in 4.24 seconds
+!! Missing server jar file. Aborting !!
+== Recompiling client ==
+> Cleaning bin
+> Recompiling
+- Done in 53.76 seconds
+> Generating client md5s
+>>> elapsed time 4m18s
+```
 
