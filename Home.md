@@ -1,5 +1,9 @@
 # alminac
 
+## Development Log and Notes
+
+ * [[Mission-1:-A-reliable,-repeatable-recipe-data-store]]
+
 ## Contributing
 
 See [CONTRIBUTING.md](/mverteuil/alminac/blob/master/CONTRIBUTING.md)
