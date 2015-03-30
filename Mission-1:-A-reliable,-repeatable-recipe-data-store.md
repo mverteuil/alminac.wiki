@@ -217,3 +217,14 @@ Success!
 >>> elapsed time 4m18s
 ```
 
+```terminal
+ ❯ ./reformat.sh                                                                                                                                                                           [8:49:43 pm]
+== MCP 9.10 (data: 9.10, client: 1.8, server: 1.8) ==
+# found ff, ff patches, srgs, name csvs, doc csvs, param csvs, astyle, astyle config, scalac, rg, ss
+== Reformating client ==
+> Cleaning sources
+> Replacing OpenGL constants
+> Reformating sources
+- Done in 15.68 seconds
+>>> elapsed time 19s
+```
