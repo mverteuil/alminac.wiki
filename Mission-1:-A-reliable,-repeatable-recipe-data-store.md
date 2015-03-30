@@ -104,3 +104,74 @@ Copying minecraft main jar... OK
 > Checking libraries...
 	Copying library trove4j... Error copying library net.sf.trove4j:trove4j:3.0.3
 ```
+
+### 1.8 ... attempts #2, #3, #4, #5
+
+I suspected that it could be like the realms issue from before, so I tried several more attempts. Each time, I removed another offending record. At the time of writing, fingers crossed, I've been sitting at `> Decompiling` for an encouraging length of time.
+
+The items removed were:
+ * net.sf.trove4j:trove4j:3.0.3
+ * java3d:vecmath:1.5.2
+ * io.netty:netty-all:4.0.15.Final
+
+An offensively long failure follows:
+```terminal
+== MCP 9.10 (data: 9.10, client: 1.8, server: 1.8) ==
+# found ff, ff patches, srgs, name csvs, doc csvs, param csvs, astyle, astyle config, scalac, rg, ss
+Looking in /Users/mverteuil/Library/Application Support/minecraft/versions for mc installs... OK
+Copying assets... OK
+Parsing JSON file... OK
+Looking for minecraft main jar... OK
+> Checking libraries...
+> Checking Natives...
+	Extracting native libtwitchsdk.dylib... OK
+	Extracting native liblwjgl.dylib... OK
+	Extracting native libjinput-osx.jnilib... OK
+	Extracting native openal.dylib... OK
+== Decompiling client using fernflower ==
+> Creating SRGs
+> Applying SpecialSource
+> Applying MCInjector
+> Creating renamed srg
+> Filtering classes
+> Decompiling
+> Unpacking jar
+> Copying sources
+> Applying fernflower fixes
+> Applying patches
+> Cleaning comments
+- Done in 188.30 seconds
+== Reformating client ==
+> Cleaning sources
+> Replacing OpenGL constants
+> Reformating sources
+- Done in 13.37 seconds
+== Updating client ==
+> Adding javadoc
+> Renaming sources
+- Done in 4.68 seconds
+!! Missing server jar file. Aborting !!
+== Recompiling client ==
+> Cleaning bin
+> Recompiling
+'"javac" -Xlint:-options -deprecation -g -source 1.6 -target 1.6 -classpath ...
+
+== ERRORS FOUND in JAVA CODE ==
+
+src/minecraft/net/minecraft/entity/player/EntityPlayerMP.java:6: error: package io.netty.buffer does not exist
+import io.netty.buffer.Unpooled;
+                      ^
+...
+
+100 errors
+==================
+
+Initial client recompile failed, correct source then run updatemd5
+>>> elapsed time 4m15s
+```
+
+Well, that seems obvious, because I've removed io.netty...whatever from the json catalog in order to make this run. So, perhaps the next step is to try and locate these classes, and then bust open the jar file and hope that placing them alongside the extracted jar is acceptable to the decompiler.
+
+Perhaps I've done something stupid or missed an instruction somewhere.
+
+
