@@ -2,7 +2,7 @@
 
 ## Development Log and Notes
 
- * [[Mission 1: A reliable, repeatable recipe data store]]
+ * [[Mission 1: A reliable, repeatable recipe data store]] :facepunch: 
 
 ## Contributing
 
