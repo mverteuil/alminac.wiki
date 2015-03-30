@@ -174,4 +174,11 @@ Well, that seems obvious, because I've removed io.netty...whatever from the json
 
 Perhaps I've done something stupid or missed an instruction somewhere.
 
+### 1.8 attempt #6
+
+Aha! I looked into the minecraft client settings and realized that they aren't actually trying to prevent you from using older versions. I was able to select 'Use client version 1.8' and on launch it downloaded the jars that the decompiler had complained about.
+
+Again, a promising amount of time has elapsed...
+
+
 
