@@ -18,5 +18,30 @@ The constituent parts are:
      - `#`
        - `Items.brick`
      
-
+--- 
  
+I'd rather extract less now so that it's less work later, so I'm going to try and aim to get the following constituent parts into this intermediary JSON format as soon as possible:
+```json
+{
+  "type": "(Recipe|ShapelessRecipe)",
+  "yield": {
+    "item": "BrickBlock",
+    "quantity": 1,
+    "metadata": null
+  },
+  "method": [
+    "##",
+    "##"
+  ],
+  "ingredients": {
+    "#": "Brick"
+  },
+}
+```
+
+I have a regex that can group these now:
+```re
+(ShapelessRecipe|Recipe)\(new ItemStack\((Items|Blocks)\.(\w+)(|, (\d+)|, (\d+), ((|4 \+ )[a-zA-Z0-9._]*(|\(\))(| \- 4)))\), new Object\[\] {((".*")('.*|.*))}
+```
+
+![Regular expression visualization](https://www.debuggex.com/i/0cYd8RGVXTg0uicU.png)
