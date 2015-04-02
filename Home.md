@@ -22,6 +22,8 @@ This methodology is applied when producing the data for this project and the ter
 
 See [CONTRIBUTING.md](/mverteuil/alminac/blob/master/CONTRIBUTING.md)
 
+I will generally try to be in #alminac on freenode.net as well.
+
 ## Links
 
 Helpful things to know about:
