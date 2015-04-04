@@ -46,3 +46,8 @@ I have a regex that can group these now:
 
 ![Regular expression visualization](https://www.debuggex.com/i/0cYd8RGVXTg0uicU.png)
 [View Regex at Debuggex](https://www.debuggex.com/r/X5M92taG-JW3w9_E)
+
+2015/04/04
+----------
+
+I've found a series of regular expressions that, when applied in the correct sequence, will produce an intermediary format for `formulae` as I've come to refer to them as. `Recipe` and `ShapelessRecipe` formula are now parseable and this can be played with using `recipe.py` and `recipes.txt`. I still need to handle the `ItemStacks` that show up in the `ShapelessRecipe` ingredients list a bit better, though.
