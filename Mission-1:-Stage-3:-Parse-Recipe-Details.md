@@ -57,3 +57,9 @@ I've found a series of regular expressions that, when applied in the correct seq
 This is ultimately how I deal with metadata:
 ![Regular expression visualization](https://www.debuggex.com/i/OlGobVA7L8Rv8wvJ.png)
 https://www.debuggex.com/r/OlGobVA7L8Rv8wvJ
+
+---
+
+All handled, moved `formula_converter.py` into `tools/`.
+
+I need to work on furnace formulae next.
