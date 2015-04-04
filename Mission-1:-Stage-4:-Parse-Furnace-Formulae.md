@@ -6,7 +6,7 @@ I think that smelting formulae can still fit within the constraints of the inter
 {'form_method': {'ingredient': {'item': 'iron_ore',
                                 'metadata': None,
                                 'quantity': '1'},
-                 'time': '0.7'},
+                 'experience': '0.7'},
   'form_type': 'Smelting',
   'form_yield': {'item': 'iron_ingot', 'metadata': None, 'quantity': '1'}
 ```
