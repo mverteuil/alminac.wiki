@@ -62,7 +62,7 @@ https://www.debuggex.com/r/OlGobVA7L8Rv8wvJ
 
 All handled, moved `formula_converter.py` into `tools/`.
 
-```json
+```python
 {'form_method': {'ingredients': {'P': {'item': 'piston',
                                         'metadata': None,
                                         'quantity': '1'},
@@ -73,7 +73,7 @@ All handled, moved `formula_converter.py` into `tools/`.
   'form_type': 'Recipe',
   'form_yield': {'item': 'sticky_piston', 'metadata': None, 'quantity': '1'}
 ```
-```json
+```python
  {'form_method': [{'item': 'paper', 'metadata': None, 'quantity': '1'},
                   {'item': 'paper', 'metadata': None, 'quantity': '1'},
                   {'item': 'paper', 'metadata': None, 'quantity': '1'},
