@@ -50,4 +50,10 @@ I have a regex that can group these now:
 2015/04/04
 ----------
 
-I've found a series of regular expressions that, when applied in the correct sequence, will produce an intermediary format for `formulae` as I've come to refer to them as. `Recipe` and `ShapelessRecipe` formula are now parseable and this can be played with using `recipe.py` and `recipes.txt`. I still need to handle the `ItemStacks` that show up in the `ShapelessRecipe` ingredients list a bit better, though.
+I've found a series of regular expressions that, when applied in the correct sequence, will produce an intermediary format for `formulae` as I've come to refer to them as. `Recipe` and `ShapelessRecipe` formula are now parseable and this can be played with using ~~`recipe.py`~~`formula_converter.py` and ~~`recipes.txt`~~`formulae.txt`. I still need to handle the `ItemStacks` that show up in the `ShapelessRecipe` ingredients list a bit better, though.
+
+--- 
+
+This is ultimately how I deal with metadata:
+![Regular expression visualization](https://www.debuggex.com/i/OlGobVA7L8Rv8wvJ.png)
+https://www.debuggex.com/r/OlGobVA7L8Rv8wvJ
