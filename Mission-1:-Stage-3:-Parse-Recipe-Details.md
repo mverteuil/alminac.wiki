@@ -62,4 +62,24 @@ https://www.debuggex.com/r/OlGobVA7L8Rv8wvJ
 
 All handled, moved `formula_converter.py` into `tools/`.
 
+```json
+{'form_method': {'ingredients': {'P': {'item': 'piston',
+                                        'metadata': None,
+                                        'quantity': '1'},
+                                  'S': {'item': 'slime_ball',
+                                        'metadata': None,
+                                        'quantity': '1'}},
+                  'shape': ['S', 'P']},
+  'form_type': 'Recipe',
+  'form_yield': {'item': 'sticky_piston', 'metadata': None, 'quantity': '1'}
+```
+```json
+ {'form_method': [{'item': 'paper', 'metadata': None, 'quantity': '1'},
+                  {'item': 'paper', 'metadata': None, 'quantity': '1'},
+                  {'item': 'paper', 'metadata': None, 'quantity': '1'},
+                  {'item': 'leather', 'metadata': None, 'quantity': '1'}],
+  'form_type': 'ShapelessRecipe',
+  'form_yield': {'item': 'book', 'metadata': None, 'quantity': '1'}}
+```
+
 I need to work on furnace formulae next.
